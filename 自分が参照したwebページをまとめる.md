@@ -19,3 +19,7 @@ https://qiita.com/Asuforce/items/c2fa32e78d0d6fcf015d
 三連バッククォート` ``` `をコードの前後に配置する。
 ### リンク
 https://dev.classmethod.jp/tool/git/syntax-highlight-language-list/  
+
+## **catコマンドでファイルに書き込む方法**
+### リンク
+https://hacknote.jp/archives/13756/
